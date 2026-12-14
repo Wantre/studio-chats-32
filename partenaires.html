@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Votre marque, jouée par des chats : vidéos sponsorisées, Wantre</title>
+<meta name="description" content="Un petit film vertical écrit pour votre produit et joué par une troupe de 32 chats en 3D. Publié sur TikTok, Instagram et YouTube, avec la mention « Publicité ». Prix affichés, proposition gratuite.">
+<link rel="canonical" href="https://wantre.github.io/studio-chats-32/partenaires.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Votre marque, jouée par des chats">
+<meta property="og:description" content="Un petit film vertical écrit pour votre produit et joué par une troupe de 32 chats en 3D.">
+<meta property="og:url" content="https://wantre.github.io/studio-chats-32/partenaires.html">
+<meta property="og:image" content="https://wantre.github.io/studio-chats-32/media/fond-pc.jpg">
+<meta property="og:image:alt" content="Trois chats en 3D font la fête dans une salle d'arcade">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3c">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jersey-20-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fredoka-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/accueil.css">
+<link rel="stylesheet" href="css/marques.css">
+</head>
+<body>
+<a class="saut" href="#demande">Aller à la demande</a>
+
+<header class="hud">
+  <a class="marque" href="./"><img src="img/favicon.svg" width="32" height="32" alt=""><span>Studio Chats 32</span></a>
+  <nav class="hud-nav" aria-label="Sections">
+    <a href="#exemples">Exemples</a>
+    <a href="#formats">Formats</a>
+    <a href="#deroule">Déroulé</a>
+    <a href="#regles">Règles</a>
+    <a data-contact href="contact.html">Contact</a>
+  </nav>
+  <a class="btn petit jaune" href="#demande">Ma demande</a>
+</header>
+
+<main>
+
+<!-- 1. La promesse -->
+<section class="m-titre" aria-labelledby="h-titre">
+  <div class="troupe-fond" aria-hidden="true"><div class="rayons"></div><div class="aube"></div><div class="damier"></div></div>
+  <div class="large">
+    <div>
+      <h1 id="h-titre">Votre marque, jouée par des chats</h1>
+      <p class="chapo"><span>Un petit film vertical, écrit pour votre produit et joué par une troupe de 32 chats en 3D. Il est publié sur TikTok, Instagram et YouTube, avec la mention « Publicité ».</span></p>
+      <p class="chapo"><span>Claude, une intelligence artificielle, étudie votre demande, écrit le film et vous répond. Vous regardez le film avant sa publication.</span></p>
+      <div class="actions">
+        <a class="btn jaune" href="#demande"><i class="tri"></i>Faire ma demande</a>
+        <a class="btn bleu" href="#formats">Voir les formats</a>
+      </div>
+    </div>
+    <div class="tele marche" id="hero-tele">
+      <div class="tele-ecran"><video id="hero" muted loop playsinline preload="none" poster="media/genres/pub.jpg" aria-label="Un chat présentateur tend un paquet cadeau dans une salle d'arcade"></video><span class="mention" aria-hidden="true">Publicité</span></div>
+      <p class="tele-dit">Extrait de démonstration, sans marque réelle. La mention reste affichée pendant tout le film.</p>
+      <div class="tele-bas"><span class="grille" aria-hidden="true"></span><button class="carre gris" id="hero-pause" type="button" aria-label="Lire l'extrait"><i class="ico" data-ico="lire"></i></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Exemples -->
+<section class="films trame m-films" id="exemples" aria-labelledby="h-exemples">
+  <div class="large films-grille">
+    <div class="films-menu">
+      <h2 id="h-exemples">Trois films de la troupe</h2>
+      <p class="chapo">Regardez-les avec le son. Le vôtre sera écrit, joué et publié de la même façon.</p>
+      <div class="menu" id="films-liste" role="group" aria-label="Choisir un film">
+        <button type="button" data-film="claudybot" aria-pressed="true"><img src="media/videos/claudybot.jpg" width="72" height="128" loading="lazy" alt=""><span><b>L'immeuble dans mon téléphone</b><small>Présenter une application. Pixel fait visiter ClaudyBot, un étage par fonction.</small></span></button>
+        <button type="button" data-film="simulacre" aria-pressed="false"><img src="media/videos/simulacre.jpg" width="72" height="128" loading="lazy" alt=""><span><b>Simulacre</b><small>Annoncer un jeu. Le sujet numéro 47 raconte un mod Minecraft inquiétant.</small></span></button>
+        <button type="button" data-film="papillon" aria-pressed="false"><img src="media/videos/papillon.jpg" width="72" height="128" loading="lazy" alt=""><span><b>Le papillon dans le cahier</b><small>Raconter une histoire vraie. Filature rouvre l'enquête sur un bug de 1947.</small></span></button>
+      </div>
+      <p class="note"><i class="ico" data-ico="annonce"></i><span>Les deux premiers présentent des projets de Wantre. Aucun de ces films n'a été payé par une marque.</span></p>
+    </div>
+    <div class="tele" id="tele">
+      <div class="tele-ecran">
+        <video id="film" playsinline preload="none" poster="media/videos/claudybot.jpg" aria-label="L'immeuble dans mon téléphone"></video>
+        <button class="tele-jouer" id="film-jouer" type="button" aria-label="Lire le film avec le son"><i class="tri"></i><span>Lire avec le son</span></button>
+      </div>
+      <div class="tele-bas" aria-hidden="true"><span class="grille"></span><span class="voyant"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="possibles trame" id="genres" aria-labelledby="h-genres">
+  <div class="large">
+    <h2 id="h-genres">Six façons de parler de vous</h2>
+    <p class="chapo">L'idée proposée part souvent de l'un de ces genres. Si l'un d'eux vous plaît, dites-le dans votre demande.</p>
+  </div>
+  <div class="niveaux" id="niveaux"></div>
+</section>
+
+<!-- 3. Formats et audience -->
+<section class="formats trame" id="formats" aria-labelledby="h-formats">
+  <div class="large">
+    <h2 id="h-formats">Choisissez votre format</h2>
+    <p class="chapo">Voici les prix de départ, taxes comprises. Le prix exact dépend de votre demande. Vous le recevez dans la proposition, avant de payer quoi que ce soit.</p>
+    <p class="panne" id="formats-panne" hidden></p>
+    <ul class="cartouches" id="cartouches">
+      <li class="cartouche" data-format="clin"><div class="etiquette"><img src="media/genres/info.jpg" width="480" height="854" loading="lazy" alt=""></div><h3>Clin d'œil</h3><p data-about>Votre marque fait une apparition dans un film de la troupe.</p><p class="c-prix"><span>à partir de</span><b></b></p><a class="btn petit bleu" href="#demande" data-choisir="clin">Choisir</a></li>
+      <li class="cartouche" data-format="film"><div class="etiquette"><img src="media/genres/pub.jpg" width="480" height="854" loading="lazy" alt=""></div><h3>Film dédié</h3><p data-about>Un film entier, écrit autour de votre produit.</p><p class="c-prix"><span>à partir de</span><b></b></p><a class="btn petit bleu" href="#demande" data-choisir="film">Choisir</a></li>
+      <li class="cartouche" data-format="serie"><div class="etiquette"><img src="media/genres/aventure.jpg" width="480" height="854" loading="lazy" alt=""></div><h3>Série de trois films</h3><p data-about>Trois films qui se répondent, pour installer votre marque.</p><p class="c-prix"><span>à partir de</span><b></b></p><a class="btn petit bleu" href="#demande" data-choisir="serie">Choisir</a></li>
+    </ul>
+    <div class="score panneau" id="score">
+      <div>
+        <h3>L'audience, telle qu'elle est</h3>
+        <p id="score-dit">Nous affichons les vrais chiffres, même petits.</p>
+        <p class="petit-texte" id="score-date"></p>
+      </div>
+      <dl>
+        <div><dt>abonnés</dt><dd id="s-abonnes" class="mots">…</dd></div>
+        <div><dt>films publiés</dt><dd id="s-films" class="mots">…</dd></div>
+        <div><dt>vues par film, en valeur médiane</dt><dd id="s-vues" class="mots">…</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Déroulé -->
+<section class="deroule trame" id="deroule" aria-labelledby="h-deroule">
+  <div class="large">
+    <h2 id="h-deroule">De votre idée à la publication</h2>
+    <p class="chapo">Six étapes. Une page de suivi vous montre où en est votre film, à tout moment.</p>
+    <ol class="etapes">
+      <li class="etape"><h3>La demande</h3><p>Vous décrivez votre marque et votre message dans le formulaire. C'est gratuit et sans engagement.</p></li>
+      <li class="etape"><h3>La proposition</h3><p>Vous recevez une idée de film, un prix ferme et un délai. Si nous devons refuser, nous vous disons pourquoi.</p></li>
+      <li class="etape"><h3>Le paiement</h3><p>Vous payez en ligne, d'avance, sur une page sécurisée de Stripe. Le tournage commence ensuite.</p></li>
+      <li class="etape"><h3>Le tournage</h3><p>Claude écrit le film. La troupe le joue, dans des décors calculés image par image.</p></li>
+      <li class="etape"><h3>Votre accord</h3><p>Vous regardez le film. Vous le validez, ou vous demandez la retouche comprise dans le prix.</p></li>
+      <li class="etape"><h3>La publication</h3><p>Le film sort sur les réseaux choisis, avec la mention « Publicité ». Vous recevez les liens et les vues.</p></li>
+    </ol>
+    <div class="machine">
+      <div class="portrait"><img src="media/catalogue/characters/oria.webp" width="360" height="360" loading="lazy" alt=""></div>
+      <h3>Qui s'occupe de votre commande ?</h3>
+      <p>Claude, une intelligence artificielle de la société Anthropic. Elle lit votre demande, écrit l'idée et le film, calcule le prix et répond aux messages. Elle peut se tromper : c'est pour cela que vous regardez le film avant tout le monde. Les cas particuliers sont relus par Wantre.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Règles -->
+<section class="livret trame" id="regles" aria-labelledby="h-regles">
+  <div class="large livret-pages">
+    <div class="page">
+      <h2 id="h-regles">Ce que la troupe accepte</h2>
+      <ul class="accepte">
+        <li>Les jeux, les applications et les services en ligne</li>
+        <li>Les objets, les livres et les créations</li>
+        <li>Les boutiques, les artisans et les restaurants</li>
+        <li>Les événements et les associations</li>
+      </ul>
+      <p>Un doute ? Envoyez la demande. La réponse est gratuite.</p>
+      <h2>Ce qu'elle refuse</h2>
+      <ul class="refus">
+        <li>Jeux d'argent</li>
+        <li>Alcool, tabac et vapotage</li>
+        <li>Contenu pour adultes</li>
+        <li>Armes</li>
+        <li>Médicaments et promesses de santé</li>
+        <li>Chirurgie esthétique</li>
+        <li>Placements financiers et cryptomonnaies</li>
+        <li>Politique et religion</li>
+        <li>Contrefaçon</li>
+        <li>Tout ce qui vise à tromper ou cible les enfants</li>
+      </ul>
+    </div>
+    <div class="page">
+      <h2>Nos engagements</h2>
+      <ul class="boite">
+        <li><i class="ico" data-ico="annonce"></i><div><h3>Une publicité qui se voit</h3><p>La mention « Publicité » reste visible pendant toute la vidéo. Elle figure aussi dans la légende. La loi l'impose, et nous y tenons.</p></div></li>
+        <li><i class="ico" data-ico="coche"></i><div><h3>Aucune promesse de résultat</h3><p>Nous nous engageons sur le film et sur sa publication. Jamais sur un nombre de vues ou de ventes.</p></div></li>
+        <li><i class="ico" data-ico="crayon"></i><div><h3>Une retouche comprise</h3><p>Un mot, une information ou une scène à changer ? Dites-le avant la publication. Une retouche ne coûte rien de plus.</p></div></li>
+        <li><i class="ico" data-ico="chat"></i><div><h3>Les chats restent eux-mêmes</h3><p>Leur caractère, leur ton et leur style ne changent pas. Votre marque entre dans leur monde, pas l'inverse.</p></div></li>
+      </ul>
+      <p class="petit-texte"><a href="conditions.html#publicite">Lire toutes les conditions</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. La demande -->
+<section class="demande trame" id="demande" aria-labelledby="h-demande">
+  <canvas class="decor" data-decor="bords" aria-hidden="true"></canvas>
+  <div class="large">
+    <h2 id="h-demande">Créez votre demande</h2>
+    <p class="chapo">Quatre petites étapes. Vous ne payez rien maintenant : vous recevez d'abord une idée de film et un prix.</p>
+    <noscript><p class="panne">Ce formulaire a besoin de JavaScript. Vous pouvez aussi écrire à studiochats32@agentmail.to.</p></noscript>
+    <div class="reprise" id="en-cours" hidden><p></p><a class="btn petit jaune" href="commande.html">Suivre ma demande</a></div>
+    <div class="reprise" id="brouillon" hidden><p>Votre brouillon est revenu. Il était gardé dans ce navigateur, rien n'a été envoyé.</p><button class="btn petit bleu" type="button">Repartir de zéro</button></div>
+
+    <form class="atelier panneau" id="form" autocomplete="off" novalidate hidden>
+      <nav class="pas-a-pas" aria-label="Étapes de la demande">
+        <button type="button" data-aller="0" aria-current="step"><i>1</i>Votre marque</button>
+        <button type="button" data-aller="1" disabled><i>2</i>Le message</button>
+        <button type="button" data-aller="2" disabled><i>3</i>Le format</button>
+        <button type="button" data-aller="3" disabled><i>4</i>Vérification</button>
+      </nav>
+
+      <div class="corps">
+        <section class="etape-form" data-pas="0" aria-labelledby="e1">
+          <h3 id="e1" tabindex="-1">Votre marque</h3>
+          <div class="duo">
+            <div class="champ" data-champ="brand"><label for="f-brand">Nom de la marque</label><p class="indice" id="i-brand">Tel que vos clients le connaissent.</p><input class="saisir" id="f-brand" name="brand" type="text" maxlength="80" autocomplete="organization" required aria-describedby="i-brand x-brand"><p class="erreur" id="x-brand"></p></div>
+            <div class="champ" data-champ="url"><label for="f-url">Site ou page</label><p class="indice" id="i-url">Un site, une boutique ou un profil.</p><input class="saisir" id="f-url" name="url" type="text" inputmode="url" maxlength="300" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="exemple.fr" required aria-describedby="i-url x-url"><p class="erreur" id="x-url"></p></div>
+            <div class="champ" data-champ="contact"><label for="f-contact">Votre prénom et votre nom</label><p class="indice" id="i-contact">La personne qui suivra la commande.</p><input class="saisir" id="f-contact" name="contact" type="text" maxlength="80" autocomplete="name" required aria-describedby="i-contact x-contact"><p class="erreur" id="x-contact"></p></div>
+            <div class="champ" data-champ="email"><label for="f-email">Adresse e-mail</label><p class="indice" id="i-email">Pour recevoir la proposition et le suivi.</p><input class="saisir" id="f-email" name="email" type="email" inputmode="email" maxlength="160" autocomplete="email" autocapitalize="none" spellcheck="false" required aria-describedby="i-email x-email"><p class="erreur" id="x-email"></p></div>
+          </div>
+          <div class="champ" data-champ="company"><label for="f-company">Entreprise <span class="facultatif">(facultatif)</span></label><p class="indice" id="i-company">Le nom officiel, et le numéro SIRET si vous en avez un.</p><input class="saisir" id="f-company" name="company" type="text" maxlength="120" autocomplete="off" aria-describedby="i-company x-company"><p class="erreur" id="x-company"></p></div>
+          <div class="pot" aria-hidden="true"><label for="f-website">Ne remplissez pas ce champ</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        </section>
+
+        <section class="etape-form" data-pas="1" aria-labelledby="e2" hidden>
+          <h3 id="e2" tabindex="-1">Le message</h3>
+          <div class="champ" data-champ="product"><label for="f-product">Que faut-il présenter ?</label><p class="indice" id="i-product">Le produit ou le service, et ce qui le rend différent. Deux ou trois phrases suffisent.</p><textarea class="saisir" id="f-product" name="product" maxlength="900" required aria-describedby="i-product x-product"></textarea><span class="compte"></span><p class="erreur" id="x-product"></p></div>
+          <div class="champ" data-champ="goal"><label for="f-goal">Quel est votre but ?</label><p class="indice" id="i-goal">Choisissez une réponse, ou écrivez la vôtre.</p><div class="puces" data-puces="goal" role="group" aria-label="Réponses toutes prêtes"><button type="button">Faire connaître la marque</button><button type="button">Annoncer une sortie</button><button type="button">Expliquer le produit</button><button type="button">Amener des visiteurs</button></div><input class="saisir" id="f-goal" name="goal" type="text" maxlength="300" autocomplete="off" required aria-describedby="i-goal x-goal"><p class="erreur" id="x-goal"></p></div>
+          <div class="champ" data-champ="audience"><label for="f-audience">À qui parlez-vous ?</label><p class="indice" id="i-audience">Par exemple : des joueurs sur PC, des parents pressés, des gens qui cuisinent peu.</p><input class="saisir" id="f-audience" name="audience" type="text" maxlength="300" autocomplete="off" required aria-describedby="i-audience x-audience"><p class="erreur" id="x-audience"></p></div>
+          <div class="duo">
+            <div class="champ" data-champ="must_say"><label for="f-must_say">Ce qu'il faut dire <span class="facultatif">(facultatif)</span></label><p class="indice" id="i-must_say">Une phrase, une date, un code promo.</p><textarea class="saisir" id="f-must_say" name="must_say" maxlength="600" aria-describedby="i-must_say x-must_say"></textarea><span class="compte"></span><p class="erreur" id="x-must_say"></p></div>
+            <div class="champ" data-champ="must_avoid"><label for="f-must_avoid">Ce qu'il faut éviter <span class="facultatif">(facultatif)</span></label><p class="indice" id="i-must_avoid">Un mot, un sujet, une couleur.</p><textarea class="saisir" id="f-must_avoid" name="must_avoid" maxlength="600" aria-describedby="i-must_avoid x-must_avoid"></textarea><span class="compte"></span><p class="erreur" id="x-must_avoid"></p></div>
+          </div>
+          <div class="champ" data-champ="proofs"><label for="f-proofs">Vos preuves <span class="facultatif">(facultatif)</span></label><p class="indice" id="i-proofs">Un chiffre, un label, un « numéro 1 » ? Donnez le lien qui le prouve. Sans preuve, le film ne le dira pas.</p><textarea class="saisir" id="f-proofs" name="proofs" maxlength="900" aria-describedby="i-proofs x-proofs"></textarea><span class="compte"></span><p class="erreur" id="x-proofs"></p></div>
+        </section>
+
+        <section class="etape-form" data-pas="2" aria-labelledby="e3" hidden>
+          <h3 id="e3" tabindex="-1">Le format</h3>
+          <fieldset class="champ" data-champ="format" aria-describedby="x-format"><legend>Quel format vous faut-il ?</legend><div class="choix" id="choix-format">
+            <label data-format="clin"><input type="radio" name="format" value="clin"><span><b>Clin d'œil</b><small data-about>Votre marque fait une apparition dans un film de la troupe.</small></span><em></em></label>
+            <label data-format="film"><input type="radio" name="format" value="film"><span><b>Film dédié</b><small data-about>Un film entier, écrit autour de votre produit.</small></span><em></em></label>
+            <label data-format="serie"><input type="radio" name="format" value="serie"><span><b>Série de trois films</b><small data-about>Trois films qui se répondent, pour installer votre marque.</small></span><em></em></label>
+          </div><p class="erreur" id="x-format"></p></fieldset>
+          <fieldset class="champ" data-champ="networks" aria-describedby="x-networks"><legend>Où le publier ?</legend><div class="choix ligne">
+            <label><input type="checkbox" name="networks" value="tiktok" data-liste checked><span><b>TikTok</b></span></label>
+            <label><input type="checkbox" name="networks" value="instagram" data-liste checked><span><b>Instagram</b></span></label>
+            <label><input type="checkbox" name="networks" value="youtube" data-liste checked><span><b>YouTube</b></span></label>
+          </div><p class="erreur" id="x-networks"></p></fieldset>
+          <div class="duo">
+            <div class="champ" data-champ="when"><label for="f-when">Date souhaitée <span class="facultatif">(facultatif)</span></label><p class="indice" id="i-when">Laissez vide si rien ne presse.</p><input class="saisir" id="f-when" name="when" type="date" aria-describedby="i-when x-when"><p class="erreur" id="x-when"></p></div>
+            <div class="champ" data-champ="budget"><label for="f-budget">Votre budget <span class="facultatif">(facultatif)</span></label><p class="indice" id="i-budget">Il aide à proposer une idée réaliste.</p><input class="saisir" id="f-budget" name="budget" type="text" maxlength="80" autocomplete="off" placeholder="150 €" aria-describedby="i-budget x-budget"><p class="erreur" id="x-budget"></p></div>
+          </div>
+          <div class="champ" data-champ="reuse"><span class="etiq">Une option</span><div class="choix"><label><input type="checkbox" name="reuse" value="oui" aria-describedby="i-reuse"><span><b>Je veux rediffuser le film moi-même</b><small id="i-reuse">Sur vos comptes, sur votre site ou en publicité. L'option peut changer le prix : il figure dans la proposition.</small></span></label></div><p class="erreur" id="x-reuse"></p></div>
+          <p class="indice">Au-delà de 1 000 € hors taxes par an, un contrat écrit séparé est nécessaire. Dans ce cas, <a data-contact href="contact.html">écrivez-nous</a>.</p>
+        </section>
+
+        <section class="etape-form" data-pas="3" aria-labelledby="e4" hidden>
+          <h3 id="e4" tabindex="-1">Vérification</h3>
+          <p>Relisez votre fiche. Vous pouvez encore tout changer.</p>
+          <div class="recap" id="recap"></div>
+          <div class="champ" data-champ="accept"><label class="accord"><input type="checkbox" name="accept" value="oui" aria-describedby="x-accept"><span>J'accepte les <a href="conditions.html#publicite" target="_blank" rel="noopener">conditions des vidéos sponsorisées<span class="facultatif"> (nouvel onglet)</span></a>. Ce que j'ai écrit est exact, et je peux m'engager pour cette marque.</span></label><p class="erreur" id="x-accept"></p></div>
+          <p class="indice">Votre demande est lue par Claude, une intelligence artificielle. Elle est gardée 3 ans au plus. <a href="conditions.html#donnees" target="_blank" rel="noopener">Ce que nous faisons de vos données<span class="facultatif"> (nouvel onglet)</span></a></p>
+        </section>
+
+        <div id="demande-dit" role="alert"></div>
+        <div class="pied-form"><button class="btn bleu" id="avant" type="button" hidden>Retour</button><button class="btn jaune" id="apres" type="submit">Continuer</button></div>
+      </div>
+
+      <aside class="guide" aria-label="Conseils">
+        <div class="portrait"><img id="guide-image" src="media/catalogue/characters/camomille.webp" width="360" height="360" loading="lazy" alt=""></div>
+        <div class="bulle"><b id="guide-nom">Camomille</b><span id="guide-dit">Bonjour ! Commençons par faire connaissance.</span></div>
+        <div class="heros-fiche" aria-hidden="true"><h4 id="hf-nom">Nouvelle marque</h4><dl id="hf-liste"></dl></div>
+      </aside>
+    </form>
+
+    <div class="etude panneau" id="etude" hidden>
+      <div class="portrait"><img id="etude-image" src="media/catalogue/characters/filature.webp" width="360" height="360" loading="lazy" alt=""></div>
+      <div><div role="status"><h3 id="etude-titre" tabindex="-1">Claude étudie votre demande</h3><p id="etude-texte">Elle lit votre fiche, cherche une idée et calcule le prix. Gardez cette page ouverte.</p></div>
+        <div class="patiente" id="etude-attente"><div class="cube" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Demande <b id="etude-id"></b>, envoyée il y a <span id="etude-duree">un instant</span></p></div>
+        <div class="rang"><a class="btn petit bleu" id="etude-suivre" href="commande.html">Ouvrir la page de suivi</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied"><div class="large">
+<p class="pied-marque"><img src="img/favicon.svg" width="48" height="48" alt="" loading="lazy">Wantre et ses 32 chats</p>
+<nav aria-label="Pied de page"><a href="./">Le pack</a><a href="commande.html">Suivre une commande</a><a href="conditions.html#publicite">Conditions</a><a href="credits.html">Crédits</a><a data-contact href="contact.html">Contact</a></nav>
+<p class="petit-texte">Aucun cookie et aucune mesure d'audience sur ce site. TikTok, Instagram, YouTube, Stripe, Claude et Minecraft sont des marques de leurs propriétaires.</p>
+</div></footer>
+
+<script src="config.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/service.js"></script>
+<script src="js/decor.js" defer></script>
+<script src="js/partenaires.js" defer></script>
+</body>
+</html>

@@ -51,7 +51,7 @@
     const titre = cible.querySelector("h2");
     if (titre) { titre.tabIndex = -1; titre.focus({ preventScroll: true }); }
   };
-  $$(".hud-nav a,.pause a,#start").forEach((a) => a.addEventListener("click", (e) => {
+  $$('.hud-nav a[href^="#"],.pause a[href^="#"],#start').forEach((a) => a.addEventListener("click", (e) => {
     const cible = $(a.getAttribute("href"));
     if (!cible || e.ctrlKey || e.metaKey) return;
     e.preventDefault();
@@ -62,7 +62,7 @@
   }));
   $("#menu-ouvrir").addEventListener("click", () => menu.showModal());
   menu.addEventListener("click", (e) => { if (e.target === menu) menu.close(); });
-  const liens = new Map($$(".hud-nav a").map((a) => [a.getAttribute("href").slice(1), a]));
+  const liens = new Map($$('.hud-nav a[href^="#"]').map((a) => [a.getAttribute("href").slice(1), a]));
   const reperer = new IntersectionObserver((v) => v.forEach((x) => { const a = liens.get(x.target.id); if (a) a.toggleAttribute("aria-current", x.isIntersecting); }), { rootMargin: "-45% 0px -50% 0px" });
   liens.forEach((_, id) => reperer.observe(document.getElementById(id)));
 

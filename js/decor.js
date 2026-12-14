@@ -30,6 +30,13 @@
       for (let y = 0; y < h; y++) for (let x = 0; x < l; x++) if (BAYER[(y % 8) * 8 + (x % 8)] / 64 < (y / h) * .9) q.fillRect(x, y, 1, 1);
       let s = 7; const hasard = () => (s = (s * 16807) % 2147483647) / 2147483647;
       formes = Array.from({ length: Math.max(6, Math.round(h / 34)) }, (_, i) => ({ f: hasard() < .5 ? CUBE : GEMME, x: (i % 2 ? l - 4 : 4) + (hasard() - .5) * Math.min(60, l * .16), y: (l < 160 ? 62 : 16) + i * 34 + hasard() * 12, r: (7 + hasard() * 9) * (l < 160 ? .7 : 1), c: ["#ffd21f", "#ff7a59", "#5aa9e6", "#7bd389"][Math.floor(hasard() * 4)], v: (.4 + hasard() * .6) * (hasard() < .5 ? 1 : -1) }));
+      // « bords » : les volumes restent dans la marge, jamais derrière un texte
+      const large = toile.dataset.decor === "bords" && toile.parentElement.querySelector(".large");
+      if (large) {
+        const marge = (large.getBoundingClientRect().left - r.left + parseFloat(getComputedStyle(large).paddingLeft)) / PAS;
+        if (marge < 8) formes = []; // téléphone : la marge est trop fine, il n'en resterait que des miettes
+        formes.forEach((q, i) => { const recul = marge - q.r * 1.9 - 1; q.x = i % 2 ? Math.max(q.x, l - recul) : Math.min(q.x, recul); });
+      }
       dessiner(0);
     };
     const dessiner = (t) => {

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Contact, Wantre et Studio Chats 32</title>
+<meta name="description" content="Une question sur le pack Studio Chats 32, un code perdu, un partenariat ? Écrivez à Wantre. Réponse le plus souvent dans l'heure.">
+<link rel="canonical" href="https://wantre.github.io/studio-chats-32/contact.html">
+<meta name="theme-color" content="#141a3c">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/accueil.css">
+<link rel="stylesheet" href="css/marques.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="hud">
+  <a class="marque" href="./"><img src="img/favicon.svg" width="32" height="32" alt=""><span>Studio Chats 32</span></a>
+  <a class="btn petit bleu" href="./">Retour au site</a>
+</header>
+<main class="simple parler" id="contenu">
+<canvas class="decor" data-decor="bords" aria-hidden="true"></canvas>
+<div class="large">
+<h1>Une question ?</h1>
+<p class="chapo">Claude, une intelligence artificielle, lit votre message et vous répond par e-&#8288;mail, le plus souvent dans l'heure. Wantre relit les cas particuliers.</p>
+
+<div class="parler-grille">
+  <div>
+    <noscript><p class="panne">Ce formulaire a besoin de JavaScript. Écrivez plutôt à studiochats32@agentmail.to.</p></noscript>
+    <form class="formulaire panneau" id="form" autocomplete="off" novalidate hidden>
+      <h2 id="h-form">Écrivez-nous</h2>
+      <fieldset class="champ" data-champ="topic" aria-describedby="x-topic"><legend>De quoi s'agit-il ?</legend><div class="choix ligne">
+        <label><input type="radio" name="topic" value="pack"><span><b>Le pack</b></span></label>
+        <label><input type="radio" name="topic" value="code"><span><b>Mon code</b></span></label>
+        <label><input type="radio" name="topic" value="partenariat"><span><b>Un partenariat</b></span></label>
+        <label><input type="radio" name="topic" value="presse"><span><b>La presse</b></span></label>
+        <label><input type="radio" name="topic" value="autre"><span><b>Autre chose</b></span></label>
+      </div><p class="erreur" id="x-topic"></p></fieldset>
+      <p class="conseil-sujet" id="conseil" aria-live="polite" hidden></p>
+      <div class="duo">
+        <div class="champ" data-champ="name"><label for="f-name">Votre nom</label><input class="saisir" id="f-name" name="name" type="text" maxlength="80" autocomplete="name" required aria-describedby="x-name"><p class="erreur" id="x-name"></p></div>
+        <div class="champ" data-champ="email"><label for="f-email">Adresse e-&#8288;mail</label><input class="saisir" id="f-email" name="email" type="email" inputmode="email" maxlength="160" autocomplete="email" autocapitalize="none" spellcheck="false" required aria-describedby="x-email"><p class="erreur" id="x-email"></p></div>
+      </div>
+      <div class="champ" data-champ="message"><label for="f-message">Votre message</label><p class="indice" id="i-message">Pour une panne, recopiez le message d'erreur et dites ce que vous faisiez.</p><textarea class="saisir" id="f-message" name="message" rows="7" maxlength="3000" required aria-describedby="i-message x-message"></textarea><span class="compte"></span><p class="erreur" id="x-message"></p></div>
+      <div class="pot" aria-hidden="true"><label for="f-website">Ne remplissez pas ce champ</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <div id="contact-dit" role="alert"></div>
+      <button class="btn jaune grand" id="envoyer" type="submit">Envoyer</button>
+      <p class="indice">Votre message est gardé 3 ans au plus. <a href="conditions.html#donnees">Ce que nous faisons de vos données</a></p>
+    </form>
+    <div class="recu panneau" id="recu" hidden>
+      <h2 id="recu-titre" tabindex="-1">Message reçu</h2>
+      <p>Voici son numéro. Gardez-le si vous devez nous réécrire.</p>
+      <p class="code-grand" id="recu-ref"></p>
+      <p id="recu-texte"></p>
+      <div class="rang"><button class="btn bleu" id="encore" type="button">Écrire un autre message</button></div>
+    </div>
+    <div class="garde-code"><i class="ico" data-ico="cle"></i><p>Ne mettez jamais votre code d'achat dans un message public : ni en commentaire d'une vidéo, ni sur un forum. Toute personne qui le lit peut s'en servir. Ce formulaire, lui, est privé.</p></div>
+  </div>
+
+  <section class="secours" aria-labelledby="h-secours">
+    <h2 id="h-secours">Réponses immédiates</h2>
+    <p class="chapo">Votre réponse est peut-être déjà là.</p>
+    <div class="carte" id="carte">
+      <h3><button type="button" aria-expanded="true" aria-controls="r1" id="q1"><i class="ico" data-ico="cle"></i>J'ai perdu mon code</button></h3>
+      <div class="reponse" id="r1" role="region" aria-labelledby="q1"><p>Ouvrez <a href="retrait.html">la borne de retrait</a> avec le navigateur utilisé lors de l'achat : il garde votre code en mémoire.</p><p>Rien ne s'affiche ? Écrivez-nous depuis cette page, avec l'adresse e-&#8288;mail et la date de l'achat.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="r2" id="q2"><i class="ico" data-ico="disquette"></i>L'installation bloque</button></h3>
+      <div class="reponse" id="r2" role="region" aria-labelledby="q2" hidden><p>Dézippez d'abord le dossier en entier, puis lancez « Installer.bat ». Il vérifie ce qui manque : Blender 5.2, Python 3.12 ou plus et ffmpeg.</p><p>Essayez ensuite « Tourner l'exemple.bat ». Si le petit film ne sort pas, envoyez-nous le message d'erreur affiché.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="r3" id="q3"><i class="ico" data-ico="piece"></i>Puis-je être remboursé ?</button></h3>
+      <div class="reponse" id="r3" role="region" aria-labelledby="q3" hidden><p>Le pack est livré tout de suite. Au moment de payer, vous renoncez donc au délai de 14 jours.</p><p>Si le pack ne correspond pas à sa description, la <a href="conditions.html#garantie">garantie légale de conformité</a> s'applique. Écrivez-nous en décrivant le problème.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="r4" id="q4"><i class="ico" data-ico="film"></i>Puis-je vendre mes vidéos ?</button></h3>
+      <div class="reponse" id="r4" role="region" aria-labelledby="q4" hidden><p>Oui. L'usage commercial est compris, dans vos vidéos comme dans vos jeux, même pour un client.</p><p>Une seule limite : ne revendez pas et ne partagez pas les fichiers du pack eux-mêmes. <a href="conditions.html#licence">Lire la licence</a></p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="r5" id="q5"><i class="ico" data-ico="pc"></i>Et sur Mac ou Linux ?</button></h3>
+      <div class="reponse" id="r5" role="region" aria-labelledby="q5" hidden><p>Le moteur n'a été testé que sur Windows 10 et 11. Ailleurs, nous ne promettons rien.</p><p>Les modèles GLB et les sons s'ouvrent sur tous les systèmes.</p></div>
+    </div>
+    <p class="note"><i class="ico" data-ico="annonce"></i><span>Vous voulez une vidéo pour votre marque ? Passez par <a href="partenaires.html">la page des marques</a> : vous y recevez une idée et un prix.</span></p>
+  </section>
+</div>
+</div>
+</main>
+<footer class="pied"><div class="large">
+<nav aria-label="Pied de page"><a href="./">Accueil</a><a href="partenaires.html">Marques</a><a href="retrait.html">Borne de retrait</a><a href="conditions.html">Conditions de vente</a><a href="credits.html">Crédits</a><a data-contact href="contact.html">Contact</a></nav>
+<p class="petit-texte">Aucun cookie et aucune mesure d'audience sur ce site.</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/service.js"></script>
+<script src="js/decor.js" defer></script>
+<script src="js/contact.js" defer></script>
+</body>
+</html>

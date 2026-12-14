@@ -1,0 +1,64 @@
+/* La page des profils : un écran de menu, tout tient sur un téléphone */
+body{min-height:100svh}
+.ecran{position:relative;display:flex;flex-direction:column;min-height:100svh;max-width:560px;margin:0 auto;padding:14px 16px calc(14px + env(safe-area-inset-bottom));overflow:clip;background:var(--abysse)}
+.ecran-fond{position:absolute;inset:0;background:var(--abysse)}
+/* image remontée : le visage des chats passe entre la carte et le menu */
+.ecran-fond img,.ecran-fond video{position:absolute;left:0;top:-13%;width:100%;height:100%;object-fit:cover}
+.ecran-fond video{opacity:0}
+.ecran-fond video.pret{opacity:1;transition:opacity .5s steps(6)}
+.ecran-fond::after{content:"";position:absolute;left:0;right:0;bottom:0;height:336px;background:var(--abysse);-webkit-mask:url(../img/voile-court.png) 0 0/24px 336px repeat-x;mask:url(../img/voile-court.png) 0 0/24px 336px repeat-x}
+.ecran>*:not(.ecran-fond){position:relative}
+
+.joueur{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 16px;padding:14px;background:var(--panneau);box-shadow:var(--biseau),0 6px 0 rgba(5,8,30,.6)}
+.avatar{position:relative;width:104px;height:104px;margin:7px;overflow:hidden;background:#26306b url(../img/favicon.svg) center/72px no-repeat;box-shadow:0 0 0 4px var(--abysse),0 0 0 7px var(--jaune)}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.joueur h1{font-size:62px}
+.joueur h1 .logo{display:block;padding-bottom:.12em}
+.joueur p{margin-top:8px;font-size:17px;line-height:1.35;font-weight:500;text-wrap:pretty}
+
+.vide{flex:1;min-height:96px;display:flex;align-items:flex-end;justify-content:flex-end;padding:12px 0}
+.menu-jeu{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.entree{position:relative;display:flex;align-items:center;gap:14px;min-height:68px;padding:8px 16px 12px;color:#fff;text-decoration:none;background:var(--panneau);box-shadow:var(--biseau),0 5px 0 rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent}
+a.entree:hover{filter:brightness(1.1)}
+a.entree:active{transform:translateY(5px);box-shadow:var(--biseau)}
+.entree .ico{width:27px;height:27px;color:var(--jaune)}
+.entree>span{flex:1;min-width:0}
+.entree b{display:block;font:400 29px/1 var(--titre)}
+.entree small{display:block;margin-top:3px;font-size:16px;line-height:1.25;color:var(--creme)}
+.entree.jaune{color:var(--nuit);background:linear-gradient(180deg,#ffe476,#ffd21f 50%,#e3b400);box-shadow:inset 0 3px 0 #fff3b4,inset 3px 0 0 #ffe476,inset 0 -3px 0 #a87f00,inset -3px 0 0 #c79a00,0 5px 0 rgba(0,0,0,.5)}
+.entree.jaune .ico,.entree.jaune small{color:var(--nuit)}
+a.entree.jaune:active{box-shadow:inset 0 3px 0 #fff3b4,inset 0 -3px 0 #a87f00}
+.reseaux{padding:10px 12px 14px;background:var(--panneau);box-shadow:var(--biseau),0 5px 0 rgba(0,0,0,.5)}
+.reseaux h2{display:flex;align-items:center;gap:14px;padding:0 4px;font-size:29px;text-shadow:none}
+.reseaux h2 .ico{width:27px;height:27px;color:var(--jaune)}
+.reseaux ul{display:flex;gap:8px;margin-top:10px}
+.reseaux li{flex:1 1 auto;min-width:0}
+.reseaux a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:2px 6px 5px;font:400 25px/1 var(--titre);color:#fff;text-decoration:none;background:#05081e;box-shadow:var(--creux)}
+.reseaux a:hover{color:var(--jaune)}
+.reseaux a .ico{width:18px;height:18px;color:var(--corail)}
+.bas{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;margin-top:10px;font-size:15px;color:var(--pale)}
+.bas a{display:inline-flex;align-items:center;min-height:44px;color:var(--creme)}
+.decor{display:none}
+
+/* sur un PC : l'écran à gauche, le menu à droite */
+@media (min-width:900px) and (min-height:600px){
+  .decor{display:block;position:fixed}
+  body{display:grid;place-items:center}
+  .ecran{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);grid-template-rows:auto auto auto;align-content:center;gap:0 64px;width:min(1080px,100%);max-width:none;min-height:min(820px,100svh);padding:24px;background:none;overflow:visible}
+  .ecran>.ecran-fond{position:relative;inset:auto;grid-column:1;grid-row:1/4;align-self:center;justify-self:center;height:min(700px,calc(100svh - 120px));aspect-ratio:9/16;box-shadow:0 0 0 8px #23242b,0 0 0 12px #77746a,0 0 0 30px #c6c3b8,0 0 0 34px #77746a,0 22px 0 30px #05081e}
+  .ecran>.ecran-fond img,.ecran>.ecran-fond video{top:0}
+  .ecran-fond::after{display:none}
+  .joueur,.menu-jeu,.bas{grid-column:2}
+  .ecran>.vide{grid-column:1;grid-row:1/4;align-self:center;justify-self:center;height:min(700px,calc(100svh - 120px));aspect-ratio:9/16;min-height:0;padding:12px}
+  .joueur{margin-bottom:22px}
+  .avatar{width:124px;height:124px}
+  .joueur h1{font-size:84px}
+  .joueur p{font-size:18px}
+  .menu-jeu{gap:16px}
+  .bas{margin-top:16px}
+}
+@media (max-width:359px){.avatar{width:76px;height:76px;margin:5px}.joueur h1{font-size:48px}.joueur p{font-size:16px}.entree b,.reseaux h2{font-size:25px}.reseaux a{font-size:21px;gap:6px}}
+@media (max-height:720px) and (max-width:899px){.avatar{width:84px;height:84px}.joueur h1{font-size:50px}.joueur p{font-size:16px;margin-top:5px}.joueur{padding:10px}.entree{min-height:60px}.menu-jeu{gap:10px}.vide{min-height:72px}}
+/* trois réseaux sur un téléphone : l'icône passe au-dessus du nom */
+@media (max-width:480px){.reseaux ul:has(li:nth-child(3):not([hidden])) li{flex:1 1 0}.reseaux ul:has(li:nth-child(3):not([hidden])) a{flex-direction:column;gap:5px;min-height:60px;padding:8px 4px 9px;font-size:23px}}
+@media (max-width:359px){.reseaux{padding-left:8px;padding-right:8px}.reseaux ul{gap:5px}.reseaux ul:has(li:nth-child(3):not([hidden])) a{font-size:20px}}

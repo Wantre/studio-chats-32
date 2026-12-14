@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wantre : des films joués par 32 chats</title>
+<meta name="description" content="Des films joués par 32 chats, avec un peu d'IA et beaucoup de croquettes. Le pack Studio Chats 32, les vidéos pour les marques et le contact.">
+<link rel="canonical" href="https://wantre.github.io/studio-chats-32/liens.html">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Wantre : des films joués par 32 chats">
+<meta property="og:description" content="Des films joués par 32 chats, avec un peu d'IA et beaucoup de croquettes.">
+<meta property="og:url" content="https://wantre.github.io/studio-chats-32/liens.html">
+<meta property="og:image" content="https://wantre.github.io/studio-chats-32/media/fond-pc.jpg">
+<meta property="og:image:alt" content="Trois chats en 3D font la fête dans une salle d'arcade">
+<meta name="theme-color" content="#141a3c">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jersey-20-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fredoka-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/liens.css">
+</head>
+<body>
+<canvas class="decor" data-decor aria-hidden="true"></canvas>
+<main class="ecran">
+  <div class="ecran-fond" id="fond" aria-hidden="true"><img src="media/fond-tel.jpg" alt="" width="720" height="1280" fetchpriority="high"></div>
+
+  <header class="joueur">
+    <div class="avatar" aria-hidden="true"><img id="avatar" src="media/identite/avatar.jpg" alt="" width="124" height="124"></div>
+    <div><h1><span class="logo">Wantre</span></h1>
+    <p>Des films joués par 32 chats, avec un peu d'IA et beaucoup de croquettes.</p></div>
+  </header>
+
+  <div class="vide"><button class="carre" id="fond-pause" type="button" hidden aria-label="Mettre l'extrait en pause"><i class="ico" data-ico="pause"></i></button></div>
+
+  <nav class="menu-jeu" aria-label="Menu">
+    <a class="entree jaune" href="./" data-bip><i class="ico" data-ico="manette"></i><span><b>Le pack Studio Chats 32</b><small><span data-prix>29 €</span>, payés une seule fois</small></span></a>
+    <a class="entree" href="partenaires.html" data-bip><i class="ico" data-ico="annonce"></i><span><b>Votre marque</b><small>dans un film de chats</small></span></a>
+    <section class="reseaux" aria-labelledby="h-videos">
+      <h2 id="h-videos"><i class="ico" data-ico="film"></i>Voir les vidéos</h2>
+      <ul>
+        <li><a data-reseau="tiktok" data-bip href="https://www.tiktok.com/@wantrepro" rel="me noopener"><i class="ico" data-ico="note"></i>TikTok</a></li>
+        <li><a data-reseau="instagram" data-bip href="https://www.instagram.com/wantrekat/" rel="me noopener"><i class="ico" data-ico="photo"></i>Instagram</a></li>
+        <li hidden><a data-reseau="youtube" data-bip href="https://www.youtube.com/" rel="me noopener"><i class="ico" data-ico="ecran"></i>YouTube</a></li>
+      </ul>
+    </section>
+    <a class="entree" data-contact data-bip href="contact.html"><i class="ico" data-ico="lettre"></i><span><b>Une question</b><small>Réponse le plus souvent dans l'heure</small></span></a>
+  </nav>
+
+  <footer class="bas"><span>Aucun cookie ici.</span><a href="conditions.html#donnees">Conditions et données</a></footer>
+</main>
+<script src="config.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/liens.js" defer></script>
+</body>
+</html>
