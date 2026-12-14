@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Studio Chats 32 : de petits films joués par des chats en 3D</title>
+<meta name="description" content="Le pack pour fabriquer sur votre PC de petits films verticaux joués par une troupe de chats, façon console 32 bits. Bibliothèque 3D, moteur pour Blender, voix, sons et guide. 29 € une fois.">
+<link rel="canonical" href="https://wantre.github.io/studio-chats-32/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Studio Chats 32">
+<meta property="og:title" content="Studio Chats 32 : de petits films joués par des chats en 3D">
+<meta property="og:description" content="Une troupe de chats en 3D, ses décors, ses sons et le moteur qui en fait des films verticaux sur votre PC. 29 € une fois.">
+<meta property="og:url" content="https://wantre.github.io/studio-chats-32/">
+<meta property="og:image" content="https://wantre.github.io/studio-chats-32/media/fond-pc.jpg">
+<meta property="og:image:alt" content="Trois chats en 3D font la fête dans une salle d'arcade">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3c">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jersey-20-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fredoka-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/accueil.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"Studio Chats 32","description":"Pack numérique pour fabriquer de petits films verticaux joués par une troupe de chats en 3D, avec Blender. Bibliothèque 3D, moteur, guide, modèles GLB, sons et musiques.","image":"https://wantre.github.io/studio-chats-32/media/fond-pc.jpg","brand":{"@type":"Brand","name":"Studio Chats 32"},"offers":{"@type":"Offer","price":"29","priceCurrency":"EUR","url":"https://wantre.github.io/studio-chats-32/#achat"}}
+</script>
+</head>
+<body>
+<a class="saut" href="#films">Aller au contenu</a>
+
+<header class="hud" id="hud">
+  <a class="marque" href="#haut"><img src="img/favicon.svg" width="32" height="32" alt=""><span>Studio Chats 32</span></a>
+  <nav class="hud-nav" aria-label="Sections">
+    <a href="#films">Films</a>
+    <a href="#possibles">Idées</a>
+    <a href="#methode">Méthode</a>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#sons">Sons</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <button class="carre" id="bips" type="button" aria-pressed="true" aria-label="Petits bruits des boutons"><i class="ico" data-ico="son"></i></button>
+  <button class="carre menu-tel" id="menu-ouvrir" type="button" aria-label="Ouvrir le menu"><i class="ico" data-ico="menu"></i></button>
+  <a class="btn petit jaune hud-achat" href="#achat" data-achat><span>Acheter, <span data-prix>29 €</span></span></a>
+</header>
+
+<dialog class="pause" id="menu" aria-labelledby="pause-titre">
+  <h2 id="pause-titre">Pause</h2>
+  <nav aria-label="Menu">
+    <a href="#films">Trois films</a>
+    <a href="#possibles">Ce qu'on peut faire</a>
+    <a href="#methode">Comment ça marche</a>
+    <a href="#catalogue">Le catalogue</a>
+    <a href="#troupe">La troupe en 3D</a>
+    <a href="#sons">Les sons</a>
+    <a href="#contenu">Contenu et configuration</a>
+    <a href="#achat">Obtenir le pack</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <form method="dialog"><button class="btn bleu" type="submit">Reprendre</button></form>
+</dialog>
+
+<main>
+
+<!-- 1. Écran titre -->
+<section class="titre" id="haut" aria-labelledby="h-titre">
+  <div class="fond" id="fond" aria-hidden="true">
+    <picture>
+      <source media="(orientation: portrait)" srcset="media/fond-tel.jpg">
+      <img src="media/fond-pc.jpg" alt="" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="voile" aria-hidden="true"></div>
+  <div class="titre-texte">
+    <h1 id="h-titre"><span class="logo">Studio<br>Chats <b>32</b></span></h1>
+    <p class="accroche"><span>De petits films verticaux, joués par une troupe de chats en 3D. Vous les fabriquez sur votre PC, avec Blender. Vous payez une seule fois.</span></p>
+    <div class="actions">
+      <a class="btn jaune start" id="start" href="#films"><i class="tri"></i>Appuyez sur Start</a>
+      <a class="btn bleu" href="#achat"><span>Voir le pack, <span data-prix>29 €</span></span></a>
+    </div>
+  </div>
+  <ul class="inventaire" id="inventaire" aria-label="Dans la bibliothèque">
+    <li><i class="ico" data-ico="chat"></i><b data-n="characters">&nbsp;</b> personnages</li>
+    <li><i class="ico" data-ico="costume"></i><b data-n="outfits">&nbsp;</b> costumes</li>
+    <li><i class="ico" data-ico="objet"></i><b data-n="props">&nbsp;</b> objets</li>
+    <li><i class="ico" data-ico="decor"></i><b data-n="sets">&nbsp;</b> décors</li>
+    <li><i class="ico" data-ico="animation"></i><b data-n="animations">&nbsp;</b> animations</li>
+  </ul>
+  <button class="carre fond-pause" id="fond-pause" type="button" hidden aria-label="Mettre le fond en pause"><i class="ico" data-ico="pause"></i></button>
+</section>
+
+<!-- 2. Trois films -->
+<section class="films" id="films" aria-labelledby="h-films">
+  <div class="large films-grille">
+    <div class="films-menu">
+      <h2 id="h-films">Trois films joués par la troupe</h2>
+      <p class="chapo">Regardez-les en entier, avec le son. La voix, la musique et les bruitages sont fabriqués sur le PC, comme les images.</p>
+      <div class="menu" id="films-liste" role="group" aria-label="Choisir un film">
+        <button type="button" data-film="claudybot" aria-pressed="true"><img src="media/videos/claudybot.jpg" width="72" height="128" loading="lazy" alt=""><span><b>L'immeuble dans mon téléphone</b><small>Présenter une application. Pixel fait visiter ClaudyBot, un étage par fonction.</small></span></button>
+        <button type="button" data-film="simulacre" aria-pressed="false"><img src="media/videos/simulacre.jpg" width="72" height="128" loading="lazy" alt=""><span><b>Simulacre</b><small>Annoncer un jeu. Le sujet numéro 47 raconte un mod Minecraft inquiétant.</small></span></button>
+        <button type="button" data-film="papillon" aria-pressed="false"><img src="media/videos/papillon.jpg" width="72" height="128" loading="lazy" alt=""><span><b>Le papillon dans le cahier</b><small>Raconter une histoire vraie. Filature rouvre l'enquête sur un bug de 1947.</small></span></button>
+      </div>
+      <p class="note"><i class="ico" data-ico="horloge"></i><span>Un film d'une minute demande environ 25 à 50 minutes de calcul sur le PC de l'auteur, équipé d'une carte RTX 5060. Un PC plus modeste mettra plus longtemps.</span></p>
+      <p class="note"><i class="ico" data-ico="disquette"></i><span>« Le papillon » n'utilise que la bibliothèque et le moteur. Les deux autres ont aussi des décors faits sur mesure, et Simulacre reprend des modèles et des sons de son jeu.</span></p>
+    </div>
+    <div class="tele" id="tele">
+      <div class="tele-ecran">
+        <video id="film" playsinline preload="none" data-affiche="media/videos/claudybot.jpg" aria-label="L'immeuble dans mon téléphone"></video>
+        <button class="tele-jouer" id="film-jouer" type="button" aria-label="Lire le film avec le son"><i class="tri"></i><span>Lire avec le son</span></button>
+      </div>
+      <div class="tele-barre">
+        <button class="carre gris" id="film-pause" type="button" aria-label="Lire"><i class="ico" data-ico="lire"></i></button>
+        <input id="film-temps" type="range" min="0" max="1000" value="0" aria-label="Position dans le film">
+        <output id="film-duree">0:00</output>
+        <button class="carre gris" id="film-son" type="button" aria-pressed="true" aria-label="Son du film"><i class="ico" data-ico="son"></i></button>
+        <button class="carre gris" id="film-plein" type="button" aria-label="Plein écran"><i class="ico" data-ico="plein"></i></button>
+      </div>
+      <div class="tele-bas" aria-hidden="true"><span class="grille"></span><span class="voyant"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Ce qu'on peut faire -->
+<section class="possibles trame" id="possibles" aria-labelledby="h-possibles">
+  <div class="large">
+    <h2 id="h-possibles">Choisissez votre scénario</h2>
+    <p class="chapo">Six façons de se servir de la troupe. Chaque extrait de cinq secondes sort du pack, sans retouche.</p>
+  </div>
+  <div class="niveaux" id="niveaux"></div>
+</section>
+
+<!-- 4. La méthode -->
+<section class="methode trame" id="methode" aria-labelledby="h-methode">
+  <div class="large">
+    <h2 id="h-methode">D'une phrase au film</h2>
+    <p class="chapo">Voici comment est né « Le papillon dans le cahier ». Rien n'est inventé pour la page : la phrase, le plan et l'image viennent du vrai film.</p>
+    <ol class="etapes">
+      <li class="etape">
+        <h3>Vous donnez une phrase</h3>
+        <div class="saisie"><p id="phrase" data-texte="Histoire vraie : le premier « vrai » bug était un papillon de nuit.">Histoire vraie : le premier « vrai » bug était un papillon de nuit.</p></div>
+        <p>Ajoutez les faits à respecter. L'assistant Claude Code, guidé par le skill du pack, écrit l'histoire et la met en scène.</p>
+        <p class="sec">Vous n'utilisez pas d'assistant ? Partez d'un exemple et changez le texte vous-même.</p>
+      </li>
+      <li class="etape etape-plan">
+        <h3>Elle devient un plan</h3>
+        <div class="plan">
+          <div class="plan-choix" role="group" aria-label="Montrer dans le plan">
+            <button type="button" data-l="texte" aria-pressed="true">Voix</button>
+            <button type="button" data-l="decor" aria-pressed="false">Décor</button>
+            <button type="button" data-l="chat" aria-pressed="false">Personnage</button>
+            <button type="button" data-l="camera" aria-pressed="false">Caméra</button>
+            <button type="button" data-l="son" aria-pressed="false">Son</button>
+          </div>
+<pre tabindex="0" aria-label="Extrait du plan du premier plan du film"><code><span data-l="texte">"say": "Ce papillon de nuit est
+  scotché dans le cahier de bord
+  d'un ordinateur."</span><span data-l="decor">"set": "salle_relais",
+"time": "nuit"</span><span data-l="chat">"character": "filature",
+"outfit": ["detective"],
+"do": [
+  {"w": 0, "action": "pense"},
+  {"w": 0.28, "action": "lit_papier",
+   "hold": "loupe"}]</span><span data-l="camera">"camera": {"frame": "objet",
+  "on": "cahier", "move": "avance"}</span><span data-l="son">"sfx": [{"w": 0.34, "id": "whoosh16"}]</span></code></pre>
+          <p class="plan-dit" id="plan-dit" aria-live="polite">La phrase dite par la voix. Les sous-titres la suivent mot à mot.</p>
+        </div>
+        <p>Un fichier texte lisible, au format JSON. Vous pouvez tout corriger à la main. Ceci est un extrait allégé.</p>
+      </li>
+      <li class="etape etape-film">
+        <h3>Votre PC tourne le film</h3>
+        <div class="rendu"><video id="rendu" muted loop playsinline preload="none" data-affiche="img/exemple.jpg" aria-label="Le plan obtenu : Filature examine le papillon scotché dans le cahier"></video><button class="carre" id="rendu-pause" type="button" aria-label="Lire l'extrait"><i class="ico" data-ico="lire"></i></button></div>
+        <p>Blender calcule les images. Le moteur ajoute la voix, la musique, les bruitages et les sous-titres.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 5. Catalogue -->
+<section class="catalogue trame" id="catalogue" aria-labelledby="h-catalogue">
+  <div class="large">
+    <div class="cat-tete">
+      <div>
+        <h2 id="h-catalogue">Toute la bibliothèque</h2>
+        <p class="chapo"><span id="cat-total">Tout est là</span>, rien n'est caché. Ce que vous voyez ici est ce que vous recevez. La bibliothèque grandit souvent, et les ajouts sont compris dans votre achat.</p>
+      </div>
+      <label class="cherche"><span>Chercher</span><input id="cat-cherche" type="search" placeholder="robot, pizza, pluie…" autocomplete="off" spellcheck="false"></label>
+    </div>
+    <div class="cat" id="cat">
+      <div class="onglets" id="cat-onglets" role="tablist" aria-label="Rayons"></div>
+      <div class="cat-corps" id="cat-corps" role="tabpanel" aria-label="Éléments du rayon">
+        <div class="cat-grille" id="cat-grille" role="listbox" aria-label="Éléments"></div>
+        <p class="cat-vide" id="cat-vide" hidden></p>
+        <div class="cat-pages"><button class="btn petit bleu" id="cat-avant" type="button"><kbd>L</kbd>Avant</button><output id="cat-page">Page 1</output><button class="btn petit bleu" id="cat-apres" type="button">Après<kbd>R</kbd></button></div>
+      </div>
+      <aside class="fiche" id="cat-fiche" aria-live="polite" aria-label="Fiche"></aside>
+    </div>
+    <noscript><p class="note">Activez JavaScript pour parcourir le catalogue.</p></noscript>
+  </div>
+</section>
+<dialog class="fiche-tel" id="fiche-tel" aria-label="Fiche"><div class="fiche" id="fiche-tel-corps"></div><div class="fiche-boutons"><button class="btn petit bleu" type="button" data-pas="-1">Précédent</button><button class="btn petit bleu" type="button" data-pas="1">Suivant</button><button class="btn petit jaune" type="button" data-fermer>Fermer</button></div></dialog>
+
+<!-- 6. Sélection de personnage -->
+<section class="troupe trame" id="troupe" aria-labelledby="h-troupe">
+  <div class="troupe-fond" aria-hidden="true"><div class="rayons"></div><div class="aube"></div><div class="damier"></div></div>
+  <div class="large troupe-grille">
+    <div class="troupe-texte">
+      <h2 id="h-troupe">Choisissez votre chat</h2>
+      <p>Ce sont les vrais modèles du pack, au format GLB. Faites-les tourner, puis ouvrez-les dans Blender, Unity ou Godot.</p>
+      <div class="portraits" id="portraits" role="group" aria-label="Personnage à afficher"></div>
+      <div class="carte-perso" aria-live="polite">
+        <h3 id="perso-nom">Pixel</h3>
+        <p id="perso-dit"></p>
+        <dl id="perso-stats"></dl>
+      </div>
+    </div>
+    <div class="scene" id="scene">
+      <canvas id="scene-3d" tabindex="0" role="img" aria-label="Modèle 3D. Flèches gauche et droite pour le faire tourner."></canvas>
+      <div class="scene-attente" id="scene-attente"><div class="cube" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><p id="scene-etat">Chargement du modèle</p></div>
+      <div class="scene-outils">
+        <button class="btn petit bleu" id="scene-pixel" type="button" aria-pressed="false">Image 32 bits</button>
+        <span class="geste">Glissez pour tourner</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Sons -->
+<section class="sons trame" id="sons" aria-labelledby="h-sons">
+  <div class="large">
+    <h2 id="h-sons">La table de mixage</h2>
+    <p class="chapo">Tous les bruitages et toutes les musiques du pack. Lancez une musique, puis tapez sur les touches par-dessus.</p>
+    <div class="table" id="table">
+      <div class="table-haut">
+        <canvas id="vu" width="192" height="36" aria-hidden="true"></canvas>
+        <p class="table-dit" id="table-dit" aria-live="polite">Prête</p>
+        <label>Musique<input type="range" id="vol-musique" min="0" max="100" value="60"></label>
+        <label>Bruitages<input type="range" id="vol-bruits" min="0" max="100" value="80"></label>
+        <button class="btn petit gris" id="sons-stop" type="button">Tout arrêter</button>
+      </div>
+      <div class="pads" id="pads" role="group" aria-label="Bruitages"></div>
+      <div class="pistes" id="pistes" role="group" aria-label="Musiques"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Le livret -->
+<section class="livret trame" id="contenu" aria-labelledby="h-contenu">
+  <div class="large livret-pages">
+    <div class="page">
+      <h2 id="h-contenu">Dans la boîte</h2>
+      <ul class="boite">
+        <li><i class="ico" data-ico="chat"></i><div><h3>La bibliothèque 3D</h3><p><span id="boite-total">Personnages, costumes, objets, décors, animations et effets</span>, faits pour aller ensemble.</p></div></li>
+        <li><i class="ico" data-ico="film"></i><div><h3>Le moteur</h3><p>Il transforme un plan écrit en film vertical : images, voix, sous-titres animés, musique et bruitages. La voix de synthèse tourne sur votre PC, gratuitement.</p></div></li>
+        <li><i class="ico" data-ico="manette"></i><div><h3>Le skill pour Claude Code</h3><p>Il apprend à l'assistant à écrire et à mettre en scène à partir d'une phrase, et à créer un objet ou un décor qui manque. Claude Code demande un abonnement vendu à part, par Anthropic. Vous pouvez vous en passer.</p></div></li>
+        <li><i class="ico" data-ico="livre"></i><div><h3>Le guide de techniques</h3><p>Accroches, structures, rythme, caméra, son et publication.</p></div></li>
+        <li><i class="ico" data-ico="objet"></i><div><h3>Les modèles en GLB</h3><p>Pour Blender, Unity, Godot et les autres logiciels qui lisent ce format.</p></div></li>
+        <li><i class="ico" data-ico="note"></i><div><h3>Les sons en fichiers</h3><p><span id="boite-sons">Les bruitages et les musiques</span>, à glisser dans votre montage.</p></div></li>
+        <li><i class="ico" data-ico="disquette"></i><div><h3>Des films d'exemple</h3><p>Avec leurs scripts, pour comprendre et repartir d'une base qui marche.</p></div></li>
+      </ul>
+    </div>
+    <div class="page">
+      <h2>Ce qu'il vous faut</h2>
+      <table class="config">
+        <tbody>
+          <tr><th scope="row">Système</th><td>Windows 10 ou 11 (testé). Mac et Linux : non testés.</td></tr>
+          <tr><th scope="row">Matériel</th><td>Un PC avec une carte graphique correcte. Les films du site ont été calculés avec une RTX 5060.</td></tr>
+          <tr><th scope="row">Logiciels</th><td>Blender 5.2, Python 3.12 ou plus et ffmpeg. Les trois sont gratuits. Au premier film, la voix se télécharge une fois (environ 400 Mo).</td></tr>
+          <tr><th scope="row">Sans le moteur</th><td>Les modèles GLB et les sons s'utilisent partout, sur n'importe quel système.</td></tr>
+        </tbody>
+      </table>
+      <h2>Ce que vous pouvez en faire</h2>
+      <ul class="droits">
+        <li class="oui"><b>Oui</b><span>Vos vidéos, même payées par un client ou monétisées.</span></li>
+        <li class="oui"><b>Oui</b><span>Vos jeux et vos applications, gratuits ou vendus.</span></li>
+        <li class="non"><b>Non</b><span>Revendre, donner ou partager les fichiers eux-mêmes, même modifiés.</span></li>
+      </ul>
+      <p class="petit-texte"><a href="conditions.html#licence">Lire la licence complète</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. L'achat -->
+<section class="achat trame" id="achat" aria-labelledby="h-achat">
+  <canvas class="decor" data-decor aria-hidden="true"></canvas>
+  <div class="large achat-grille">
+    <div class="boitier" id="boitier" aria-hidden="true">
+      <div class="bloc">
+        <div class="face devant"><img src="media/fond-tel.jpg" loading="lazy" alt=""><span class="logo">Studio<br>Chats <b>32</b></span><em>Pour Windows et Blender</em></div>
+        <div class="face dos"></div><div class="face tranche"><span>Studio Chats 32</span></div><div class="face droite"></div><div class="face haut"></div><div class="face bas"></div>
+      </div>
+    </div>
+    <div class="commande panneau">
+      <h2 id="h-achat">Obtenir le pack</h2>
+      <p class="prix"><b data-prix>29 €</b><span>une seule fois, taxes comprises</span></p>
+      <ul class="coche">
+        <li>Tout le contenu présenté sur cette page</li>
+        <li>Les mises à jour de la bibliothèque</li>
+        <li>L'usage commercial dans vos vidéos et vos jeux</li>
+      </ul>
+      <label class="accord" id="accord-bloc" hidden><input type="checkbox" id="accord"><span>Je veux recevoir le pack tout de suite. Je renonce donc à mon droit de rétractation de 14 jours et j'accepte les <a href="conditions.html">conditions de vente</a>.</span></label>
+      <p class="erreur" id="accord-erreur" role="alert"></p>
+      <a class="btn jaune grand" id="payer" role="button" aria-disabled="true">Bientôt disponible</a>
+      <p class="stripe">Paiement sécurisé par Stripe. Sur votre relevé : DELAHOST</p>
+      <div class="suite">
+        <h3>Et après le paiement ?</h3>
+        <p>Vous arrivez aussitôt sur <a href="retrait.html">la borne de retrait</a>. Votre code s'affiche dès que Stripe confirme le paiement, et vous téléchargez le pack. Gardez ce code : il sert aussi pour les mises à jour.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Questions -->
+<section class="questions trame" id="questions" aria-labelledby="h-questions">
+  <div class="large">
+    <h2 id="h-questions">Carte mémoire</h2>
+    <p class="chapo">Les réponses sont déjà sauvegardées. Choisissez un bloc.</p>
+    <div class="carte" id="carte">
+      <p class="carte-aide">Votre question n'est pas là ? Écrivez sur <a data-contact href="https://github.com/Wantre/studio-chats-32/issues">la page d'aide</a>.</p>
+      <h3><button type="button" aria-expanded="true" aria-controls="q1" id="b1"><i class="ico" data-ico="manette"></i>Faut-il savoir programmer ?</button></h3>
+      <div class="reponse" id="q1" role="region" aria-labelledby="b1"><p>Non pour lancer l'exemple et utiliser l'assistant : vous écrivez une phrase, il prépare le plan.</p><p>Sans assistant, vous modifiez un fichier texte en suivant les exemples et le guide. Il faut tout de même être à l'aise pour installer des logiciels sur Windows.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q2" id="b2"><i class="ico" data-ico="chat"></i>L'assistant IA est-il obligatoire ?</button></h3>
+      <div class="reponse" id="q2" role="region" aria-labelledby="b2" hidden><p>Non. Le moteur fonctionne sans lui. Le skill fourni est fait pour Claude Code, un logiciel d'Anthropic qui demande un abonnement vendu à part.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q3" id="b3"><i class="ico" data-ico="horloge"></i>Combien de temps prend un film ?</button></h3>
+      <div class="reponse" id="q3" role="region" aria-labelledby="b3" hidden><p>Pour une minute de film, comptez environ 25 à 50 minutes de calcul avec une carte RTX 5060, celle de l'auteur. Votre durée dépendra de votre carte graphique et du nombre de plans.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q4" id="b4"><i class="ico" data-ico="pc"></i>Est-ce que ça marche sur Mac ou Linux ?</button></h3>
+      <div class="reponse" id="q4" role="region" aria-labelledby="b4" hidden><p>Le moteur n'a été testé que sur Windows 10 et 11. Sur Mac et Linux, nous ne promettons rien. Les modèles GLB et les sons, eux, s'ouvrent sur tous les systèmes.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q5" id="b5"><i class="ico" data-ico="piece"></i>Puis-je gagner de l'argent avec mes films ?</button></h3>
+      <div class="reponse" id="q5" role="region" aria-labelledby="b5" hidden><p>Vous en avez le droit : l'usage commercial est autorisé dans vos vidéos et vos jeux. Nous ne promettons ni vues ni revenus. Cela dépend de vos idées et de votre public.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q6" id="b6"><i class="ico" data-ico="disquette"></i>Comment vais-je recevoir le pack ?</button></h3>
+      <div class="reponse" id="q6" role="region" aria-labelledby="b6" hidden><p>Juste après le paiement, vous arrivez sur la borne de retrait. Votre code s'affiche dès que Stripe confirme le paiement, en général en quelques secondes. Le téléchargement se fait sur la même page.</p><p>Si notre machine redémarre à ce moment-là, le code peut demander jusqu'à quelques heures. La page vous donne alors une adresse à garder pour revenir.</p><p>Gardez le code : il sert aussi pour les mises à jour.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q7" id="b7"><i class="ico" data-ico="objet"></i>Comment fonctionnent les mises à jour ?</button></h3>
+      <div class="reponse" id="q7" role="region" aria-labelledby="b7" hidden><p>De nouveaux objets, décors et personnages rejoignent souvent la bibliothèque. Retournez sur <a href="retrait.html">la borne de retrait</a> avec votre code : elle donne la dernière version, sans supplément.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q8" id="b8"><i class="ico" data-ico="cle"></i>Et si je perds mon code ?</button></h3>
+      <div class="reponse" id="q8" role="region" aria-labelledby="b8" hidden><p>Ouvrez la borne de retrait avec le navigateur utilisé lors de l'achat : il garde votre code en mémoire.</p><p>Sinon, écrivez sur <a data-contact href="https://github.com/Wantre/studio-chats-32/issues">la page d'aide</a>. Elle est publique : n'y mettez jamais votre code, votre reçu ni votre adresse.</p></div>
+      <h3><button type="button" aria-expanded="false" aria-controls="q9" id="b9"><i class="ico" data-ico="livre"></i>Puis-je être remboursé ?</button></h3>
+      <div class="reponse" id="q9" role="region" aria-labelledby="b9" hidden><p>Le pack est livré tout de suite, donc vous renoncez au délai de 14 jours au moment de payer. Regardez bien le catalogue et la configuration avant.</p><p>Si le pack ne correspond pas à ce qui est décrit, la <a href="conditions.html#garantie">garantie légale de conformité</a> s'applique.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="large">
+    <p class="pied-marque"><img src="img/favicon.svg" width="48" height="48" alt="" loading="lazy">Studio Chats 32, version <span data-version>1.0</span></p>
+    <nav aria-label="Pied de page"><a href="retrait.html">Borne de retrait</a><a href="conditions.html">Conditions de vente</a><a href="credits.html">Crédits</a><a data-contact href="https://github.com/Wantre/studio-chats-32/issues">Aide et contact</a></nav>
+    <p class="petit-texte">Aucun cookie et aucune mesure d'audience sur ce site. Blender, Unity, Godot, Claude Code et Minecraft sont des marques de leurs propriétaires, sans lien avec ce pack.</p>
+  </div>
+</footer>
+
+<div class="barre" id="barre"><p><b data-prix>29 €</b>une fois</p><a class="btn petit jaune" href="#achat" data-achat>Acheter</a></div>
+<div class="iris" id="iris" aria-hidden="true"></div>
+
+<script src="config.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/decor.js" defer></script>
+<script src="js/accueil.js" defer></script>
+</body>
+</html>
